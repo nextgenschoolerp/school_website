@@ -52,25 +52,7 @@
         </ul>
       </nav>
     </div>
-    // <a class="block" href="${root}index.html" aria-label="Knowva Systems home">
-    //   <svg viewBox="0 0 1184 208" class="block w-full" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    //     <text x="-7" y="202" fill="#161b2d" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="210" font-weight="800" letter-spacing="-12" textLength="737" lengthAdjust="spacingAndGlyphs">Knowva</text>
-    //     <circle cx="984" cy="118" r="89" fill="#ffbc74"/>
-    //     <g fill="none" stroke="#bd5117" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-    //       <path d="M774 50l88-29-30 47-11-16-47-2 88-29-41 31-6 15 10-9" fill="#f3f2ff"/>
-    //       <path d="M778 57c-94 38 76 50 48 15-20-23-78 66-26 101" stroke-dasharray="5 8"/>
-    //       <path d="M984 77V13m0 2q12-7 25 0t24 0v24q-12 7-24 0t-25 0" fill="#bd5117"/>
-    //       <path d="M803 204v-79h350v79z" fill="#f3f2ff"/>
-    //       <path d="M797 125h360M798 157h357"/>
-    //       <path d="M920 204V113l64-44 64 44v91z" fill="#f3f2ff"/>
-    //       <path d="M910 119l74-51 74 51M953 204v-33a31 31 0 0 1 62 0v33M984 141v63"/>
-    //       <circle cx="984" cy="110" r="16"/><path d="M984 100v11l7 4"/>
-    //       <path stroke-width="9" stroke-linecap="butt" d="M823 135v13m0 22v17M849 135v13m0 22v17M875 135v13m0 22v17M901 135v13m0 22v17M1066 135v13m0 22v17M1092 135v13m0 22v17M1118 135v13m0 22v17M1144 135v13m0 22v17"/>
-    //       <g transform="translate(791 204)"><rect x="-20" y="-105" width="40" height="79" rx="20" fill="#fac394"/><path d="M0 0v-77m0 25-10-10m10 21 10-10"/></g><g transform="translate(1152 204)"><rect x="-20" y="-105" width="40" height="79" rx="20" fill="#fac394"/><path d="M0 0v-77m0 25-10-10m10 21 10-10"/></g>
-    //       <path d="M747 204h435"/>
-    //     </g>
-    //   </svg>
-    // </a>
+   
     <div class="ks-base flex flex-wrap justify-between items-center gap-4 py-5 text-xs text-on-surface-variant">
       <span>&copy; ${COPYRIGHT_YEAR} Knowva Systems. All rights reserved.</span>
       <span class="hidden sm:inline">School ERP · Made for schools in India</span>
