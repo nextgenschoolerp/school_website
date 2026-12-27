@@ -5,112 +5,66 @@
  *   <div id="site-footer" data-root="../"></div>        (data-root = path back to the site root)
  *   <script src="{root}assets/js/site-footer.js"></script>
  *
- * Edit FOOTER_COLUMNS below to change links for all pages at once.
- * Link targets are relative to the site root; `pages/` is added automatically.
+ * Footer links use the root path supplied by each page.
  */
 (function () {
-  'use strict';
-
-  var FOOTER_COLUMNS = [
-    {
-      title: 'Product',
-      links: [
-        { label: 'Overview', href: 'pages/product.html#overview' },
-        { label: 'Students', href: 'pages/product.html#students' },
-        { label: 'Admissions', href: 'pages/product.html#admissions' },
-        { label: 'Staff & faculty', href: 'pages/product.html#staff' },
-        { label: 'Payroll', href: 'pages/product.html#payroll' },
-        { label: 'Academics & Exams', href: 'pages/product.html#academics' },
-        { label: 'Teaching & Planning', href: 'pages/product.html#teaching' },
-        { label: 'Attendance', href: 'pages/product.html#attendance' },
-        { label: 'Fees & payments', href: 'pages/fees.html' },
-        { label: 'Transport & Auxiliary', href: 'pages/product.html#transport' },
-        { label: 'Communications', href: 'pages/product.html#communications' },
-        { label: 'Calendar', href: 'pages/product.html#calendar' },
-        { label: 'Reports', href: 'pages/product.html#reports' },
-        { label: 'Documents & Settings', href: 'pages/product.html#documents' }
-      ]
-    },
-    {
-      title: 'Solutions',
-      links: [
-        { label: 'Trustees & Owners', href: 'pages/solutions.html#trustees' },
-        { label: 'Principals', href: 'pages/solutions.html#principals' },
-        { label: 'Admissions Head', href: 'pages/solutions.html#admissions' },
-        { label: 'Academic Coordinators', href: 'pages/solutions.html#coordinators' },
-        { label: 'Teachers', href: 'pages/solutions.html#teachers' },
-        { label: 'Finance & Accounts', href: 'pages/solutions.html#finance' },
-        { label: 'Transport Manager', href: 'pages/solutions.html#transport' },
-        { label: 'IT & System Admins', href: 'pages/solutions.html#admins' }
-      ]
-    },
-    {
-      title: 'Company',
-      links: [
-        { label: 'About Knowva Systems', href: 'pages/about.html' },
-        { label: 'Security & Compliance', href: 'pages/security.html' },
-        { label: 'Resources & Guides', href: 'pages/resources.html' },
-        { label: 'Careers', href: 'pages/about.html#careers' },
-        { label: 'Contact Us', href: 'pages/demo.html' }
-      ]
-    },
-    {
-      title: 'Legal & Compliance',
-      links: [
-        { label: 'Privacy Policy', href: 'pages/security.html#privacy' },
-        { label: 'Terms of Service', href: 'pages/security.html#terms' },
-        { label: 'Student Data Safety (DPDP Act India)', href: 'pages/security.html#dpdp' },
-        { label: 'CBSE/ICSE Board Audit readiness', href: 'pages/security.html#board-audit' }
-      ]
-    }
-  ];
-
-  var COPYRIGHT = '© Knowva Systems Inc. All rights reserved. Made for schools in India.';
-
-  var SOCIAL_ICONS = ['share', 'public', 'smart_display'];
-
-  function escapeHtml(text) {
-    return String(text)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
+  "use strict";
+  var COPYRIGHT_YEAR = new Date().getFullYear();
 
   function buildFooter(root) {
-    var columns = FOOTER_COLUMNS.map(function (column) {
-      var items = column.links.map(function (link) {
-        return '<li><a href="' + root + escapeHtml(link.href) + '">' + escapeHtml(link.label) + '</a></li>';
-      }).join('');
-      return (
-        '<div class="kv-ft-col">' +
-          '<h4>' + escapeHtml(column.title) + '</h4>' +
-          '<ul>' + items + '</ul>' +
-        '</div>'
-      );
-    }).join('');
-
-    var icons = SOCIAL_ICONS.map(function (name) {
-      return '<span class="material-symbols-outlined" aria-hidden="true">' + name + '</span>';
-    }).join('');
-
-    return (
-      '<footer class="kv-footer">' +
-        '<div class="kv-ft-inner">' +
-          '<div class="kv-ft-grid">' + columns + '</div>' +
-          '<div class="kv-ft-bottom">' +
-            '<p>' + escapeHtml(COPYRIGHT) + '</p>' +
-            '<div class="kv-ft-icons">' + icons + '</div>' +
-          '</div>' +
-        '</div>' +
-      '</footer>'
-    );
+    return `<!-- Footer  -->
+<footer id="ks-end" class="bg-surface-container-low text-on-surface font-sans border-t border-outline-variant/45">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="ks-layout grid grid-cols-2 gap-x-6 gap-y-9 py-12 md:grid-cols-3 lg:grid-cols-12 lg:py-16">
+      <div class="ks-start col-span-2 md:col-span-3 lg:col-span-6">
+        <p class="text-xs font-bold uppercase tracking-[0.16em] text-primary">School ERP pricing</p>
+        <h2 class="mt-4 text-3xl sm:text-5xl font-bold leading-[1.08] tracking-[-0.045em]">What would it cost<br>for <span class="text-primary">your school?</span></h2>
+        <div class="ks-actions mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <a class="inline-flex items-center justify-center gap-3 rounded-full bg-on-surface px-5 py-3 text-sm font-semibold text-white hover:bg-navy-dark" href="${root}pages/pricing.html">Estimate annual cost <span aria-hidden="true">&#8599;</span></a>
+          <a class="inline-flex items-center justify-center gap-3 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-on-primary hover:bg-primary-hover" href="${root}pages/demo.html">Book a Demo <span aria-hidden="true">&#8594;</span></a>
+        </div>
+      </div>
+      <nav aria-label="Footer School ERP" class="lg:col-span-2">
+        <h3 class="text-sm font-bold">School ERP</h3>
+        <ul class="mt-5 grid gap-3 text-sm text-on-surface-variant">
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/product.html">All modules</a></li>
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/solutions.html">Staff solutions</a></li>
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/capabilities.html">Multi-campus ERP</a></li>
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/security.html">Data security</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer Get started" class="lg:col-span-2">
+        <h3 class="text-sm font-bold">Get started</h3>
+        <ul class="mt-5 grid gap-3 text-sm text-on-surface-variant">
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/parent-app.html">Mobile app</a></li>
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/pricing.html">Compare plans</a></li>
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/demo.html">Book a demo</a></li>
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}#faq">FAQs</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer Knowva Systems" class="col-span-2 md:col-span-1 lg:col-span-2">
+        <h3 class="text-sm font-bold">Knowva Systems</h3>
+        <ul class="mt-5 grid gap-3 text-sm text-on-surface-variant">
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/about.html">About us</a></li>
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/resources.html">Resources</a></li>
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/demo.html">Talk to our team</a></li>
+          <li><a class="hover:text-primary hover:underline underline-offset-4" href="${root}pages/privacy.html">Privacy policy</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="ks-base flex flex-wrap justify-between items-center gap-4 py-5 text-xs text-on-surface-variant">
+      <span>&copy; ${COPYRIGHT_YEAR} Knowva Systems. All rights reserved.</span>
+      <span class="hidden sm:inline">School ERP · Made for schools in India</span>
+      <!-- <a class="font-bold hover:underline" href="#top">Back to top ↑</a> -->
+    </div>
+  </div>
+</footer>`;
   }
 
   function init() {
-    var mount = document.getElementById('site-footer');
+    var mount = document.getElementById("site-footer");
     if (!mount) return;
-    var root = mount.getAttribute('data-root') || '';
+    var root = mount.getAttribute("data-root") || "";
     mount.innerHTML = buildFooter(root);
   }
 
