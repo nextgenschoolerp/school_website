@@ -52,7 +52,6 @@
         </ul>
       </nav>
     </div>
-   
     <div class="ks-base flex flex-wrap justify-between items-center gap-4 py-5 text-xs text-on-surface-variant">
       <span>&copy; ${COPYRIGHT_YEAR} Knowva Systems. All rights reserved.</span>
       <span class="hidden sm:inline">School ERP · Made for schools in India</span>
