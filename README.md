@@ -87,7 +87,7 @@ The header is defined once, in `assets/js/site-header.js` (markup) and `assets/c
 
 ### Shared site footer
 
-The footer works the same way: `assets/js/site-footer.js` (content and links) and `assets/css/site-footer.css` (styles). Every page has `<div id="site-footer" data-root="…">` where the footer used to be. To change footer links, edit `FOOTER_COLUMNS` in `site-footer.js`. Every page updates.
+The footer is rendered by `assets/js/site-footer.js` using Tailwind utility classes. Every page has `<div id="site-footer" data-root="…">` where the footer appears. To change footer links or content, edit the markup in `buildFooter` in `site-footer.js`. Every page updates.
 
 ### What `assets/js/app.js` does
 

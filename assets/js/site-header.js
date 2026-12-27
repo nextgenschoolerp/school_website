@@ -62,7 +62,7 @@
       '<header class="kv-header" id="kv-header">' +
         '<div class="kv-bar">' +
           '<a class="kv-brand" href="' + root + 'index.html" aria-label="Knowva System home">' +
-            '<img class="kv-logo" src="' + root + 'assets/img/knowva-logo-icon.png" alt="" width="36" height="36">' +
+            '<img class="kv-logo" src="' + root + 'assets/img/knowva-logo-icon-72.png" alt="" width="36" height="36">' +
             '<span class="kv-brand-text">' +
               '<span class="kv-brand-name">Knowva Systems</span>' +
               '<span class="kv-brand-tag">School ERP</span>' +
